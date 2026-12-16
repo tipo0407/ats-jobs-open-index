@@ -1,0 +1,115 @@
+{
+  "generatedAt": "2026-12-16T23:52:03.654Z",
+  "companiesCount": 303,
+  "activeBoardsWithJobs": 301,
+  "totalJobsCount": 5735,
+  "gzipBytes": 2759084,
+  "byAts": {
+    "ashby": 2759,
+    "smartrecruiters": 248,
+    "lever": 466,
+    "greenhouse": 2262
+  },
+  "topTechStack": [
+    {
+      "tech": "Python",
+      "count": 929
+    },
+    {
+      "tech": "Salesforce",
+      "count": 681
+    },
+    {
+      "tech": "Anthropic",
+      "count": 516
+    },
+    {
+      "tech": "AWS",
+      "count": 486
+    },
+    {
+      "tech": "TypeScript",
+      "count": 411
+    },
+    {
+      "tech": "GCP",
+      "count": 379
+    },
+    {
+      "tech": "Kubernetes",
+      "count": 351
+    },
+    {
+      "tech": "React",
+      "count": 343
+    },
+    {
+      "tech": "OpenAI",
+      "count": 330
+    },
+    {
+      "tech": "Segment",
+      "count": 270
+    },
+    {
+      "tech": "Spark",
+      "count": 260
+    },
+    {
+      "tech": "Azure",
+      "count": 254
+    },
+    {
+      "tech": "PostgreSQL",
+      "count": 245
+    },
+    {
+      "tech": "Snowflake",
+      "count": 200
+    },
+    {
+      "tech": "Terraform",
+      "count": 193
+    },
+    {
+      "tech": "Stripe",
+      "count": 189
+    },
+    {
+      "tech": "JavaScript",
+      "count": 185
+    },
+    {
+      "tech": "Java",
+      "count": 155
+    },
+    {
+      "tech": "HubSpot",
+      "count": 154
+    },
+    {
+      "tech": "MCP",
+      "count": 146
+    },
+    {
+      "tech": "Node.js",
+      "count": 146
+    },
+    {
+      "tech": "Datadog",
+      "count": 132
+    },
+    {
+      "tech": "Shopify",
+      "count": 132
+    },
+    {
+      "tech": "Databricks",
+      "count": 124
+    },
+    {
+      "tech": "RAG",
+      "count": 121
+    }
+  ]
+}

@@ -1,0 +1,2729 @@
+[
+  {
+    "ats": "smartrecruiters",
+    "slug": "Eurofins",
+    "name": "Eurofins",
+    "category": "saas",
+    "domain": "eurofins.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2651
+  },
+  {
+    "ats": "ashby",
+    "slug": "openai",
+    "name": "OpenAI",
+    "category": "ai",
+    "domain": "openai.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 902
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "databricks",
+    "name": "Databricks",
+    "category": "ai",
+    "domain": "databricks.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 782
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "stripe",
+    "name": "Stripe",
+    "category": "fintech",
+    "domain": "stripe.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 736
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "anthropic",
+    "name": "Anthropic",
+    "category": "ai",
+    "domain": "anthropic.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 720
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "cloudflare",
+    "name": "Cloudflare",
+    "category": "devtools",
+    "domain": "cloudflare.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 554
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "mongodb",
+    "name": "MongoDB",
+    "category": "devtools",
+    "domain": "mongodb.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 451
+  },
+  {
+    "ats": "smartrecruiters",
+    "slug": "Experian",
+    "name": "Experian",
+    "category": "fintech",
+    "domain": "experian.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 417
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "datadog",
+    "name": "Datadog",
+    "category": "devtools",
+    "domain": "datadoghq.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 403
+  },
+  {
+    "ats": "smartrecruiters",
+    "slug": "WesternDigital",
+    "name": "Western Digital",
+    "category": "devtools",
+    "domain": "westerndigital.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 354
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "okta",
+    "name": "Okta",
+    "category": "devtools",
+    "domain": "okta.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 345
+  },
+  {
+    "ats": "ashby",
+    "slug": "harvey",
+    "name": "Harvey",
+    "category": "ai",
+    "domain": "harvey.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 341
+  },
+  {
+    "ats": "smartrecruiters",
+    "slug": "Wise",
+    "name": "Wise",
+    "category": "fintech",
+    "domain": "wise.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 338
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "coreweave",
+    "name": "CoreWeave",
+    "category": "ai",
+    "domain": "coreweave.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 331
+  },
+  {
+    "ats": "lever",
+    "slug": "palantir",
+    "name": "Palantir",
+    "category": "ai",
+    "domain": "palantir.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 311
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "elastic",
+    "name": "Elastic",
+    "category": "devtools",
+    "domain": "elastic.co",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 302
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "brex",
+    "name": "Brex",
+    "category": "fintech",
+    "domain": "brex.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 273
+  },
+  {
+    "ats": "lever",
+    "slug": "zoox",
+    "name": "Zoox",
+    "category": "ai",
+    "domain": "zoox.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 266
+  },
+  {
+    "ats": "ashby",
+    "slug": "crusoe",
+    "name": "Crusoe",
+    "category": "ai",
+    "domain": "crusoe.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 251
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "gitlab",
+    "name": "GitLab",
+    "category": "devtools",
+    "domain": "gitlab.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 235
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "flexport",
+    "name": "Flexport",
+    "category": "saas",
+    "domain": "flexport.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 230
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "coinbase",
+    "name": "Coinbase",
+    "category": "fintech",
+    "domain": "coinbase.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 225
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "affirm",
+    "name": "Affirm",
+    "category": "fintech",
+    "domain": "affirm.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 220
+  },
+  {
+    "ats": "ashby",
+    "slug": "sierra",
+    "name": "Sierra",
+    "category": "ai",
+    "domain": "sierra.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 199
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "robinhood",
+    "name": "Robinhood",
+    "category": "fintech",
+    "domain": "robinhood.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 186
+  },
+  {
+    "ats": "ashby",
+    "slug": "ramp",
+    "name": "Ramp",
+    "category": "fintech",
+    "domain": "ramp.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 185
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "reddit",
+    "name": "Reddit",
+    "category": "saas",
+    "domain": "reddit.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 183
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "airbnb",
+    "name": "Airbnb",
+    "category": "saas",
+    "domain": "airbnb.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 172
+  },
+  {
+    "ats": "ashby",
+    "slug": "notion",
+    "name": "Notion",
+    "category": "saas",
+    "domain": "notion.so",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 169
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "fivetran",
+    "name": "Fivetran",
+    "category": "devtools",
+    "domain": "fivetran.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 168
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "scaleai",
+    "name": "Scale AI",
+    "category": "ai",
+    "domain": "scale.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 165
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "astranis",
+    "name": "Astranis",
+    "category": "saas",
+    "domain": "astranis.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 161
+  },
+  {
+    "ats": "ashby",
+    "slug": "legionhealth",
+    "name": "Legion Health",
+    "category": "ai",
+    "domain": "legionhealth.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 156
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "figma",
+    "name": "Figma",
+    "category": "saas",
+    "domain": "figma.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 153
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "intercom",
+    "name": "Intercom",
+    "category": "saas",
+    "domain": "intercom.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 151
+  },
+  {
+    "ats": "smartrecruiters",
+    "slug": "Sodexo",
+    "name": "Sodexo",
+    "category": "saas",
+    "domain": "sodexo.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 151
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "lyft",
+    "name": "Lyft",
+    "category": "saas",
+    "domain": "lyft.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 147
+  },
+  {
+    "ats": "ashby",
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "category": "ai",
+    "domain": "perplexity.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 146
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "pinterest",
+    "name": "Pinterest",
+    "category": "saas",
+    "domain": "pinterest.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 138
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "klaviyo",
+    "name": "Klaviyo",
+    "category": "saas",
+    "domain": "klaviyo.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 128
+  },
+  {
+    "ats": "ashby",
+    "slug": "cohere",
+    "name": "Cohere",
+    "category": "ai",
+    "domain": "cohere.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 125
+  },
+  {
+    "ats": "lever",
+    "slug": "aleph",
+    "name": "Aleph",
+    "category": "fintech",
+    "domain": "getaleph.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 122
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "asana",
+    "name": "Asana",
+    "category": "saas",
+    "domain": "asana.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 120
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "grafanalabs",
+    "name": "Grafana Labs",
+    "category": "devtools",
+    "domain": "grafana.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 120
+  },
+  {
+    "ats": "ashby",
+    "slug": "zip",
+    "name": "Zip",
+    "category": "saas",
+    "domain": "ziphq.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 111
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "instacart",
+    "name": "Instacart",
+    "category": "saas",
+    "domain": "instacart.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 107
+  },
+  {
+    "ats": "ashby",
+    "slug": "langchain",
+    "name": "LangChain",
+    "category": "ai",
+    "domain": "langchain.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 106
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "twilio",
+    "name": "Twilio",
+    "category": "devtools",
+    "domain": "twilio.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 102
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "tailscale",
+    "name": "Tailscale",
+    "category": "devtools",
+    "domain": "tailscale.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 102
+  },
+  {
+    "ats": "ashby",
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "category": "ai",
+    "domain": "elevenlabs.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 92
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "gusto",
+    "name": "Gusto",
+    "category": "fintech",
+    "domain": "gusto.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 89
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "dropbox",
+    "name": "Dropbox",
+    "category": "saas",
+    "domain": "dropbox.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 81
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "togetherai",
+    "name": "Together AI",
+    "category": "ai",
+    "domain": "together.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 79
+  },
+  {
+    "ats": "ashby",
+    "slug": "trm-labs",
+    "name": "TRM Labs",
+    "category": "ai",
+    "domain": "trmlabs.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 79
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "vercel",
+    "name": "Vercel",
+    "category": "devtools",
+    "domain": "vercel.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 77
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "billiontoone",
+    "name": "BillionToOne",
+    "category": "saas",
+    "domain": "billiontoone.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 77
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "chime",
+    "name": "Chime",
+    "category": "fintech",
+    "domain": "chime.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 76
+  },
+  {
+    "ats": "ashby",
+    "slug": "billiontoone",
+    "name": "BillionToOne",
+    "category": "saas",
+    "domain": "billiontoone.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 76
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "alpaca",
+    "name": "Alpaca",
+    "category": "ai",
+    "domain": "alpaca.markets",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 75
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "faire",
+    "name": "Faire",
+    "category": "saas",
+    "domain": "faire.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 70
+  },
+  {
+    "ats": "ashby",
+    "slug": "modal",
+    "name": "Modal",
+    "category": "devtools",
+    "domain": "modal.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 64
+  },
+  {
+    "ats": "lever",
+    "slug": "meesho",
+    "name": "Meesho",
+    "category": "saas",
+    "domain": "meesho.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 64
+  },
+  {
+    "ats": "ashby",
+    "slug": "ashby",
+    "name": "Ashby",
+    "category": "saas",
+    "domain": "ashbyhq.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 61
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "duolingo",
+    "name": "Duolingo",
+    "category": "saas",
+    "domain": "duolingo.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 60
+  },
+  {
+    "ats": "lever",
+    "slug": "ro",
+    "name": "Ro",
+    "category": "saas",
+    "domain": "ro.co",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 54
+  },
+  {
+    "ats": "ashby",
+    "slug": "overview",
+    "name": "Overview",
+    "category": "ai",
+    "domain": "overview.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 54
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "instawork",
+    "name": "Instawork",
+    "category": "saas",
+    "domain": "instawork.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 51
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "humaninterest",
+    "name": "Human Interest",
+    "category": "fintech",
+    "domain": "humaninterest.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 51
+  },
+  {
+    "ats": "ashby",
+    "slug": "writer",
+    "name": "Writer",
+    "category": "ai",
+    "domain": "writer.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 50
+  },
+  {
+    "ats": "ashby",
+    "slug": "amplitude",
+    "name": "Amplitude",
+    "category": "devtools",
+    "domain": "amplitude.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 50
+  },
+  {
+    "ats": "ashby",
+    "slug": "vanta",
+    "name": "Vanta",
+    "category": "saas",
+    "domain": "vanta.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 46
+  },
+  {
+    "ats": "ashby",
+    "slug": "taktile",
+    "name": "Taktile",
+    "category": "ai",
+    "domain": "taktile.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 46
+  },
+  {
+    "ats": "ashby",
+    "slug": "adaptyv",
+    "name": "Adaptyv",
+    "category": "ai",
+    "domain": "adaptyvbio.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 44
+  },
+  {
+    "ats": "smartrecruiters",
+    "slug": "Canva",
+    "name": "Canva",
+    "category": "saas",
+    "domain": "canva.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 43
+  },
+  {
+    "ats": "ashby",
+    "slug": "kalshi",
+    "name": "Kalshi",
+    "category": "fintech",
+    "domain": "kalshi.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 43
+  },
+  {
+    "ats": "ashby",
+    "slug": "watershed",
+    "name": "Watershed",
+    "category": "saas",
+    "domain": "watershed.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 42
+  },
+  {
+    "ats": "ashby",
+    "slug": "hex",
+    "name": "Hex",
+    "category": "devtools",
+    "domain": "hex.tech",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 41
+  },
+  {
+    "ats": "ashby",
+    "slug": "parallel",
+    "name": "Parallel Bio",
+    "category": "ai",
+    "domain": "parallel.bio",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 41
+  },
+  {
+    "ats": "ashby",
+    "slug": "render",
+    "name": "Render",
+    "category": "devtools",
+    "domain": "render.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 40
+  },
+  {
+    "ats": "ashby",
+    "slug": "stepful",
+    "name": "Stepful",
+    "category": "saas",
+    "domain": "stepful.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 40
+  },
+  {
+    "ats": "ashby",
+    "slug": "voize",
+    "name": "voize",
+    "category": "ai",
+    "domain": "voize.de",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 40
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "mixpanel",
+    "name": "Mixpanel",
+    "category": "saas",
+    "domain": "mixpanel.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 38
+  },
+  {
+    "ats": "ashby",
+    "slug": "deepgram",
+    "name": "Deepgram",
+    "category": "ai",
+    "domain": "deepgram.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 38
+  },
+  {
+    "ats": "ashby",
+    "slug": "roboflow",
+    "name": "Roboflow",
+    "category": "ai",
+    "domain": "roboflow.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 38
+  },
+  {
+    "ats": "ashby",
+    "slug": "arq",
+    "name": "ARQ",
+    "category": "fintech",
+    "domain": "arqfinance.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 37
+  },
+  {
+    "ats": "ashby",
+    "slug": "fieldguide",
+    "name": "Fieldguide",
+    "category": "ai",
+    "domain": "fieldguide.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 36
+  },
+  {
+    "ats": "lever",
+    "slug": "coupa",
+    "name": "Coupa",
+    "category": "saas",
+    "domain": "coupa.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 35
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "maymobility",
+    "name": "May Mobility",
+    "category": "ai",
+    "domain": "maymobility.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 35
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "prolific",
+    "name": "Prolific",
+    "category": "saas",
+    "domain": "prolific.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 35
+  },
+  {
+    "ats": "ashby",
+    "slug": "encord",
+    "name": "Encord",
+    "category": "ai",
+    "domain": "encord.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 34
+  },
+  {
+    "ats": "lever",
+    "slug": "finn",
+    "name": "Finn",
+    "category": "ai",
+    "domain": "getfinn.us",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 34
+  },
+  {
+    "ats": "ashby",
+    "slug": "replit",
+    "name": "Replit",
+    "category": "devtools",
+    "domain": "replit.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 33
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "checkr",
+    "name": "Checkr",
+    "category": "ai",
+    "domain": "checkr.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 33
+  },
+  {
+    "ats": "ashby",
+    "slug": "versemedical",
+    "name": "Verse Medical",
+    "category": "ai",
+    "domain": "versemedical.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 33
+  },
+  {
+    "ats": "ashby",
+    "slug": "curri",
+    "name": "Curri",
+    "category": "saas",
+    "domain": "curri.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 33
+  },
+  {
+    "ats": "ashby",
+    "slug": "linear",
+    "name": "Linear",
+    "category": "devtools",
+    "domain": "linear.app",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 32
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "odeko",
+    "name": "Odeko",
+    "category": "saas",
+    "domain": "odeko.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 32
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "launchdarkly",
+    "name": "LaunchDarkly",
+    "category": "devtools",
+    "domain": "launchdarkly.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 31
+  },
+  {
+    "ats": "ashby",
+    "slug": "eightsleep",
+    "name": "Eight Sleep",
+    "category": "saas",
+    "domain": "eightsleep.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 31
+  },
+  {
+    "ats": "ashby",
+    "slug": "confido",
+    "name": "Confido",
+    "category": "ai",
+    "domain": "confidotech.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 31
+  },
+  {
+    "ats": "ashby",
+    "slug": "clipboard",
+    "name": "Clipboard",
+    "category": "saas",
+    "domain": "clipboardworks.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 30
+  },
+  {
+    "ats": "ashby",
+    "slug": "apollo",
+    "name": "Apollo",
+    "category": "devtools",
+    "domain": "apollographql.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 29
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "kalshi",
+    "name": "Kalshi",
+    "category": "fintech",
+    "domain": "kalshi.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 28
+  },
+  {
+    "ats": "ashby",
+    "slug": "vetcove",
+    "name": "Vetcove",
+    "category": "saas",
+    "domain": "vetcove.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 28
+  },
+  {
+    "ats": "ashby",
+    "slug": "candidhealth",
+    "name": "Candid Health",
+    "category": "saas",
+    "domain": "candidhealth.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 28
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "hackerrank",
+    "name": "HackerRank",
+    "category": "devtools",
+    "domain": "hackerrank.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 27
+  },
+  {
+    "ats": "ashby",
+    "slug": "speak",
+    "name": "Speak",
+    "category": "ai",
+    "domain": "speak.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 27
+  },
+  {
+    "ats": "ashby",
+    "slug": "permitflow",
+    "name": "PermitFlow",
+    "category": "ai",
+    "domain": "permitflow.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 27
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "discord",
+    "name": "Discord",
+    "category": "saas",
+    "domain": "discord.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 26
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "squarespace",
+    "name": "Squarespace",
+    "category": "saas",
+    "domain": "squarespace.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 24
+  },
+  {
+    "ats": "ashby",
+    "slug": "attio",
+    "name": "Attio",
+    "category": "saas",
+    "domain": "attio.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 24
+  },
+  {
+    "ats": "ashby",
+    "slug": "shepherd",
+    "name": "Shepherd",
+    "category": "fintech",
+    "domain": "shepherdinsurance.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 24
+  },
+  {
+    "ats": "ashby",
+    "slug": "nash",
+    "name": "Nash",
+    "category": "devtools",
+    "domain": "usenash.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 24
+  },
+  {
+    "ats": "ashby",
+    "slug": "odys-aviation",
+    "name": "Odys Aviation",
+    "category": "saas",
+    "domain": "odysaviation.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 23
+  },
+  {
+    "ats": "ashby",
+    "slug": "mach9",
+    "name": "Mach9",
+    "category": "ai",
+    "domain": "mach9.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 23
+  },
+  {
+    "ats": "ashby",
+    "slug": "sieve",
+    "name": "Sieve",
+    "category": "ai",
+    "domain": "sievedata.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 23
+  },
+  {
+    "ats": "ashby",
+    "slug": "rescale",
+    "name": "Rescale",
+    "category": "devtools",
+    "domain": "rescale.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 22
+  },
+  {
+    "ats": "ashby",
+    "slug": "aleph",
+    "name": "Aleph",
+    "category": "fintech",
+    "domain": "getaleph.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 22
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "algolia",
+    "name": "Algolia",
+    "category": "devtools",
+    "domain": "algolia.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 21
+  },
+  {
+    "ats": "ashby",
+    "slug": "gigs",
+    "name": "Gigs",
+    "category": "ai",
+    "domain": "gigs.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 21
+  },
+  {
+    "ats": "ashby",
+    "slug": "padlet",
+    "name": "Padlet",
+    "category": "saas",
+    "domain": "padlet.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 20
+  },
+  {
+    "ats": "ashby",
+    "slug": "webflow",
+    "name": "Webflow",
+    "category": "saas",
+    "domain": "webflow.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 20
+  },
+  {
+    "ats": "ashby",
+    "slug": "gecko-robotics",
+    "name": "Gecko Robotics",
+    "category": "ai",
+    "domain": "geckorobotics.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 20
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "assemblyai",
+    "name": "AssemblyAI",
+    "category": "ai",
+    "domain": "assemblyai.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 19
+  },
+  {
+    "ats": "ashby",
+    "slug": "aios",
+    "name": "AIOS",
+    "category": "ai",
+    "domain": "aiosmedical.notion.site",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 19
+  },
+  {
+    "ats": "lever",
+    "slug": "gridware",
+    "name": "Gridware",
+    "category": "saas",
+    "domain": "gridware.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 19
+  },
+  {
+    "ats": "ashby",
+    "slug": "tavus",
+    "name": "Tavus",
+    "category": "ai",
+    "domain": "tavus.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 19
+  },
+  {
+    "ats": "lever",
+    "slug": "netomi",
+    "name": "Netomi",
+    "category": "ai",
+    "domain": "netomi.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 18
+  },
+  {
+    "ats": "lever",
+    "slug": "multiplylabs",
+    "name": "Multiply Labs",
+    "category": "saas",
+    "domain": "multiplylabs.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 18
+  },
+  {
+    "ats": "lever",
+    "slug": "skyways",
+    "name": "Skyways",
+    "category": "ai",
+    "domain": "skyways.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 18
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "xendit",
+    "name": "Xendit",
+    "category": "devtools",
+    "domain": "xendit.co",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 18
+  },
+  {
+    "ats": "lever",
+    "slug": "snappr",
+    "name": "Snappr",
+    "category": "saas",
+    "domain": "snappr.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 17
+  },
+  {
+    "ats": "ashby",
+    "slug": "captivateiq",
+    "name": "CaptivateIQ",
+    "category": "fintech",
+    "domain": "captivateiq.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 17
+  },
+  {
+    "ats": "ashby",
+    "slug": "abacum",
+    "name": "Abacum",
+    "category": "ai",
+    "domain": "abacum.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 17
+  },
+  {
+    "ats": "ashby",
+    "slug": "signoz",
+    "name": "SigNoz",
+    "category": "devtools",
+    "domain": "signoz.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 17
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "ginkgobioworks",
+    "name": "Ginkgo Bioworks",
+    "category": "saas",
+    "domain": "ginkgobioworks.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 16
+  },
+  {
+    "ats": "ashby",
+    "slug": "radar",
+    "name": "RADAR",
+    "category": "ai",
+    "domain": "goradar.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 16
+  },
+  {
+    "ats": "ashby",
+    "slug": "middesk",
+    "name": "Middesk",
+    "category": "fintech",
+    "domain": "middesk.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 16
+  },
+  {
+    "ats": "ashby",
+    "slug": "sphere",
+    "name": "Sphere",
+    "category": "ai",
+    "domain": "getsphere.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 16
+  },
+  {
+    "ats": "ashby",
+    "slug": "broccoli",
+    "name": "Broccoli AI",
+    "category": "ai",
+    "domain": "broccoli.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 16
+  },
+  {
+    "ats": "lever",
+    "slug": "outreach",
+    "name": "Outreach",
+    "category": "saas",
+    "domain": "outreach.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 15
+  },
+  {
+    "ats": "lever",
+    "slug": "tovala",
+    "name": "Tovala",
+    "category": "saas",
+    "domain": "tovala.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 15
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "ophelia",
+    "name": "Ophelia",
+    "category": "saas",
+    "domain": "ophelia.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 15
+  },
+  {
+    "ats": "ashby",
+    "slug": "luminai",
+    "name": "Luminai",
+    "category": "ai",
+    "domain": "luminai.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 15
+  },
+  {
+    "ats": "ashby",
+    "slug": "charge-robotics",
+    "name": "Charge Robotics",
+    "category": "saas",
+    "domain": "chargerobotics.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 15
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "pelago",
+    "name": "Pelago",
+    "category": "saas",
+    "domain": "pelagohealth.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 14
+  },
+  {
+    "ats": "lever",
+    "slug": "mytos",
+    "name": "Mytos",
+    "category": "saas",
+    "domain": "mytos.bio",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 14
+  },
+  {
+    "ats": "ashby",
+    "slug": "turion-space",
+    "name": "Turion Space",
+    "category": "saas",
+    "domain": "turionspace.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 14
+  },
+  {
+    "ats": "ashby",
+    "slug": "circuithub",
+    "name": "CircuitHub",
+    "category": "saas",
+    "domain": "circuithub.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 13
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "givecampus",
+    "name": "GiveCampus",
+    "category": "fintech",
+    "domain": "go.givecampus.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 13
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "albedo",
+    "name": "Albedo",
+    "category": "saas",
+    "domain": "albedo.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 13
+  },
+  {
+    "ats": "ashby",
+    "slug": "classdojo",
+    "name": "ClassDojo",
+    "category": "saas",
+    "domain": "classdojo.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 12
+  },
+  {
+    "ats": "ashby",
+    "slug": "duffel",
+    "name": "Duffel",
+    "category": "devtools",
+    "domain": "duffel.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 12
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "nabis",
+    "name": "Nabis",
+    "category": "fintech",
+    "domain": "nabis.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 12
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "pairteam",
+    "name": "Pair Team",
+    "category": "saas",
+    "domain": "pairteam.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 12
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "recidiviz",
+    "name": "Recidiviz",
+    "category": "saas",
+    "domain": "recidiviz.org",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 12
+  },
+  {
+    "ats": "ashby",
+    "slug": "junction",
+    "name": "Junction",
+    "category": "devtools",
+    "domain": "junction.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 12
+  },
+  {
+    "ats": "lever",
+    "slug": "blue",
+    "name": "Blue",
+    "category": "ai",
+    "domain": "heyblue.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 12
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "airtable",
+    "name": "Airtable",
+    "category": "saas",
+    "domain": "airtable.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 11
+  },
+  {
+    "ats": "ashby",
+    "slug": "posthog",
+    "name": "PostHog",
+    "category": "devtools",
+    "domain": "posthog.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 11
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "qventus",
+    "name": "Qventus",
+    "category": "ai",
+    "domain": "qventus.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 11
+  },
+  {
+    "ats": "ashby",
+    "slug": "spellbrush",
+    "name": "Spellbrush",
+    "category": "ai",
+    "domain": "spellbrush.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 11
+  },
+  {
+    "ats": "ashby",
+    "slug": "promise",
+    "name": "Promise",
+    "category": "ai",
+    "domain": "promise-pay.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 11
+  },
+  {
+    "ats": "ashby",
+    "slug": "vori",
+    "name": "Vori",
+    "category": "saas",
+    "domain": "vori.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 11
+  },
+  {
+    "ats": "ashby",
+    "slug": "humaans",
+    "name": "Humaans",
+    "category": "ai",
+    "domain": "humaans.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 11
+  },
+  {
+    "ats": "lever",
+    "slug": "handoff",
+    "name": "Handoff",
+    "category": "ai",
+    "domain": "handoff.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 11
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "goatgroup",
+    "name": "GOAT Group",
+    "category": "saas",
+    "domain": "goatgroup.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 10
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "groww",
+    "name": "Groww",
+    "category": "fintech",
+    "domain": "groww.in",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 10
+  },
+  {
+    "ats": "ashby",
+    "slug": "wonderly",
+    "name": "Wonderly",
+    "category": "ai",
+    "domain": "wonderly.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 10
+  },
+  {
+    "ats": "ashby",
+    "slug": "blissway",
+    "name": "Blissway",
+    "category": "ai",
+    "domain": "blissway.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 10
+  },
+  {
+    "ats": "ashby",
+    "slug": "ziina",
+    "name": "Ziina",
+    "category": "fintech",
+    "domain": "ziina.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 10
+  },
+  {
+    "ats": "ashby",
+    "slug": "triomics",
+    "name": "Triomics",
+    "category": "ai",
+    "domain": "triomics.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 10
+  },
+  {
+    "ats": "ashby",
+    "slug": "bree",
+    "name": "Bree",
+    "category": "fintech",
+    "domain": "trybree.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 10
+  },
+  {
+    "ats": "ashby",
+    "slug": "pinecone",
+    "name": "Pinecone",
+    "category": "ai",
+    "domain": "pinecone.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 9
+  },
+  {
+    "ats": "ashby",
+    "slug": "magic",
+    "name": "Magic",
+    "category": "ai",
+    "domain": "getmagic.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 9
+  },
+  {
+    "ats": "ashby",
+    "slug": "revenuecat",
+    "name": "RevenueCat",
+    "category": "devtools",
+    "domain": "revenuecat.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 9
+  },
+  {
+    "ats": "ashby",
+    "slug": "dyneti",
+    "name": "Dyneti Technologies",
+    "category": "devtools",
+    "domain": "dyneti.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 9
+  },
+  {
+    "ats": "lever",
+    "slug": "fampay",
+    "name": "FamPay",
+    "category": "fintech",
+    "domain": "fampay.in",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 9
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "swayable",
+    "name": "Swayable",
+    "category": "ai",
+    "domain": "swayable.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 9
+  },
+  {
+    "ats": "ashby",
+    "slug": "ello",
+    "name": "Ello",
+    "category": "ai",
+    "domain": "ello.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 9
+  },
+  {
+    "ats": "ashby",
+    "slug": "atob",
+    "name": "AtoB",
+    "category": "fintech",
+    "domain": "atob.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 9
+  },
+  {
+    "ats": "ashby",
+    "slug": "rivia",
+    "name": "Rivia.AI",
+    "category": "saas",
+    "domain": "rivia.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 9
+  },
+  {
+    "ats": "ashby",
+    "slug": "atlas",
+    "name": "Atlas",
+    "category": "saas",
+    "domain": "atlas.kitchen",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 9
+  },
+  {
+    "ats": "lever",
+    "slug": "prosper",
+    "name": "Prosper",
+    "category": "ai",
+    "domain": "getprosper.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 9
+  },
+  {
+    "ats": "smartrecruiters",
+    "slug": "ServiceTitan",
+    "name": "ServiceTitan",
+    "category": "saas",
+    "domain": "servicetitan.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "lever",
+    "slug": "mashgin",
+    "name": "Mashgin",
+    "category": "ai",
+    "domain": "mashgin.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "ashby",
+    "slug": "cambly",
+    "name": "Cambly",
+    "category": "saas",
+    "domain": "cambly.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "bitmovin",
+    "name": "Bitmovin",
+    "category": "devtools",
+    "domain": "bitmovin.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "lever",
+    "slug": "canarytechnologies",
+    "name": "Canary Technologies",
+    "category": "saas",
+    "domain": "canarytechnologies.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "postscript",
+    "name": "Postscript",
+    "category": "ai",
+    "domain": "postscript.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "generalproximity",
+    "name": "General Proximity",
+    "category": "saas",
+    "domain": "generalproximity.bio",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "ashby",
+    "slug": "stable",
+    "name": "Stable",
+    "category": "saas",
+    "domain": "usestable.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "ashby",
+    "slug": "flint",
+    "name": "Flint",
+    "category": "saas",
+    "domain": "withflint.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "ashby",
+    "slug": "arketa",
+    "name": "Arketa",
+    "category": "saas",
+    "domain": "arketa.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "ashby",
+    "slug": "spruceid",
+    "name": "SpruceID",
+    "category": "devtools",
+    "domain": "spruceid.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "ashby",
+    "slug": "camber",
+    "name": "Camber",
+    "category": "saas",
+    "domain": "camber.health",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "ashby",
+    "slug": "topline-pro",
+    "name": "Topline Pro",
+    "category": "ai",
+    "domain": "toplinepro.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "ashby",
+    "slug": "recall",
+    "name": "Recall.ai",
+    "category": "ai",
+    "domain": "recall.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "ashby",
+    "slug": "cinder",
+    "name": "Cinder",
+    "category": "ai",
+    "domain": "cinder.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "lever",
+    "slug": "unusual",
+    "name": "Unusual",
+    "category": "ai",
+    "domain": "unusual.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 8
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "cockroachlabs",
+    "name": "Cockroach Labs",
+    "category": "devtools",
+    "domain": "cockroachlabs.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "resend",
+    "name": "Resend",
+    "category": "devtools",
+    "domain": "resend.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "snapmagic",
+    "name": "SnapMagic",
+    "category": "ai",
+    "domain": "snapmagic.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "lattice",
+    "name": "Lattice",
+    "category": "saas",
+    "domain": "lattice.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "prelim",
+    "name": "Prelim",
+    "category": "fintech",
+    "domain": "prelim.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "titan",
+    "name": "Titan",
+    "category": "fintech",
+    "domain": "titan.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "prodigal",
+    "name": "Prodigal",
+    "category": "ai",
+    "domain": "prodigaltech.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "mutiny",
+    "name": "Mutiny",
+    "category": "ai",
+    "domain": "mutinyhq.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "bunkerhillhealth",
+    "name": "Bunkerhill Health",
+    "category": "ai",
+    "domain": "bunkerhillhealth.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "ditto",
+    "name": "Ditto",
+    "category": "devtools",
+    "domain": "dittowords.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "anima",
+    "name": "Anima",
+    "category": "saas",
+    "domain": "animahealth.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "greatquestion",
+    "name": "Great Question",
+    "category": "saas",
+    "domain": "greatquestion.co",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "jiga",
+    "name": "Jiga",
+    "category": "saas",
+    "domain": "jiga.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "parallel-bio",
+    "name": "Parallel Bio",
+    "category": "ai",
+    "domain": "parallel.bio",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "agave",
+    "name": "Agave",
+    "category": "ai",
+    "domain": "useagave.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "complif",
+    "name": "Complif",
+    "category": "ai",
+    "domain": "complif.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "posh",
+    "name": "Posh",
+    "category": "ai",
+    "domain": "poshenergy.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 7
+  },
+  {
+    "ats": "ashby",
+    "slug": "sift",
+    "name": "Sift",
+    "category": "ai",
+    "domain": "sift.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "ashby",
+    "slug": "reach",
+    "name": "Reach",
+    "category": "saas",
+    "domain": "reachpower.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "aon3d",
+    "name": "AON3D",
+    "category": "saas",
+    "domain": "aon3d.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "modernhealth",
+    "name": "Modern Health",
+    "category": "saas",
+    "domain": "modernhealth.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "ashby",
+    "slug": "freshpaint",
+    "name": "Freshpaint",
+    "category": "devtools",
+    "domain": "freshpaint.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "lever",
+    "slug": "doola",
+    "name": "doola",
+    "category": "fintech",
+    "domain": "doola.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "ashby",
+    "slug": "atomic",
+    "name": "Atomic",
+    "category": "ai",
+    "domain": "atomicvest.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "ashby",
+    "slug": "axle-health",
+    "name": "Axle Health",
+    "category": "saas",
+    "domain": "axlehealth.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "lever",
+    "slug": "finch",
+    "name": "Finch",
+    "category": "devtools",
+    "domain": "tryfinch.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "ashby",
+    "slug": "popl",
+    "name": "Popl",
+    "category": "ai",
+    "domain": "popl.co",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "ashby",
+    "slug": "enode",
+    "name": "Enode",
+    "category": "devtools",
+    "domain": "enode.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "ashby",
+    "slug": "zensors",
+    "name": "Zensors",
+    "category": "ai",
+    "domain": "zensors.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "ashby",
+    "slug": "meticulous",
+    "name": "Meticulous",
+    "category": "devtools",
+    "domain": "meticulous.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "ashby",
+    "slug": "invert",
+    "name": "Invert",
+    "category": "ai",
+    "domain": "invertbio.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "ashby",
+    "slug": "mintlify",
+    "name": "Mintlify",
+    "category": "devtools",
+    "domain": "mintlify.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "ashby",
+    "slug": "complete",
+    "name": "Complete",
+    "category": "saas",
+    "domain": "complete.so",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "lever",
+    "slug": "text",
+    "name": "Text.ai",
+    "category": "ai",
+    "domain": "text.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 6
+  },
+  {
+    "ats": "ashby",
+    "slug": "influxdata",
+    "name": "InfluxData",
+    "category": "devtools",
+    "domain": "influxdata.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 5
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "radar",
+    "name": "RADAR",
+    "category": "ai",
+    "domain": "goradar.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 5
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "sendbird",
+    "name": "Sendbird",
+    "category": "ai",
+    "domain": "sendbird.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 5
+  },
+  {
+    "ats": "lever",
+    "slug": "voltalabs",
+    "name": "Volta Labs, Inc.",
+    "category": "saas",
+    "domain": "voltalabs.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 5
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "porter",
+    "name": "Porter",
+    "category": "devtools",
+    "domain": "porter.run",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 5
+  },
+  {
+    "ats": "lever",
+    "slug": "people-ai",
+    "name": "People.ai",
+    "category": "ai",
+    "domain": "people.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 5
+  },
+  {
+    "ats": "ashby",
+    "slug": "nomic",
+    "name": "Nomic Bio",
+    "category": "saas",
+    "domain": "nomic.bio",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 5
+  },
+  {
+    "ats": "ashby",
+    "slug": "authzed",
+    "name": "authzed",
+    "category": "ai",
+    "domain": "authzed.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 5
+  },
+  {
+    "ats": "ashby",
+    "slug": "phoenix",
+    "name": "Phoenix",
+    "category": "saas",
+    "domain": "phoenix.ca",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 5
+  },
+  {
+    "ats": "ashby",
+    "slug": "kodex",
+    "name": "Kodex",
+    "category": "saas",
+    "domain": "kodexglobal.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 5
+  },
+  {
+    "ats": "ashby",
+    "slug": "craniometrix",
+    "name": "Craniometrix",
+    "category": "ai",
+    "domain": "craniometrix.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 5
+  },
+  {
+    "ats": "ashby",
+    "slug": "zapier",
+    "name": "Zapier",
+    "category": "saas",
+    "domain": "zapier.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 4
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "tempo",
+    "name": "Tempo",
+    "category": "ai",
+    "domain": "tempo.fit",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 4
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "novacredit",
+    "name": "Nova Credit",
+    "category": "fintech",
+    "domain": "novacredit.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 4
+  },
+  {
+    "ats": "ashby",
+    "slug": "upcodes",
+    "name": "UpCodes",
+    "category": "ai",
+    "domain": "up.codes",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 4
+  },
+  {
+    "ats": "ashby",
+    "slug": "assembly",
+    "name": "Assembly",
+    "category": "ai",
+    "domain": "assembly.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 4
+  },
+  {
+    "ats": "ashby",
+    "slug": "golinks",
+    "name": "GoLinks",
+    "category": "ai",
+    "domain": "golinks.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 4
+  },
+  {
+    "ats": "ashby",
+    "slug": "hotplate",
+    "name": "Hotplate",
+    "category": "saas",
+    "domain": "hotplate.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 4
+  },
+  {
+    "ats": "ashby",
+    "slug": "kingdom",
+    "name": "Kingdom",
+    "category": "saas",
+    "domain": "kingdomsuperculture.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 4
+  },
+  {
+    "ats": "ashby",
+    "slug": "finch",
+    "name": "Finch",
+    "category": "devtools",
+    "domain": "tryfinch.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 4
+  },
+  {
+    "ats": "ashby",
+    "slug": "vapi",
+    "name": "Vapi",
+    "category": "ai",
+    "domain": "vapi.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 4
+  },
+  {
+    "ats": "lever",
+    "slug": "epsilon3",
+    "name": "Epsilon3",
+    "category": "ai",
+    "domain": "epsilon3.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 4
+  },
+  {
+    "ats": "ashby",
+    "slug": "formance",
+    "name": "Formance",
+    "category": "devtools",
+    "domain": "formance.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 4
+  },
+  {
+    "ats": "ashby",
+    "slug": "runway",
+    "name": "Runway",
+    "category": "ai",
+    "domain": "runwayml.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "ashby",
+    "slug": "ycombinator",
+    "name": "Y Combinator",
+    "category": "fintech",
+    "domain": "ycombinator.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "lever",
+    "slug": "quartzy",
+    "name": "Quartzy",
+    "category": "saas",
+    "domain": "quartzy.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "picnicai",
+    "name": "PicnicAI",
+    "category": "ai",
+    "domain": "picnic.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "lob",
+    "name": "Lob",
+    "category": "saas",
+    "domain": "lob.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "ashby",
+    "slug": "mednet",
+    "name": "Mednet",
+    "category": "saas",
+    "domain": "themednet.org",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "ashby",
+    "slug": "cointracker",
+    "name": "CoinTracker",
+    "category": "fintech",
+    "domain": "cointracker.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "ashby",
+    "slug": "moderntreasury",
+    "name": "Modern Treasury",
+    "category": "devtools",
+    "domain": "moderntreasury.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "lever",
+    "slug": "zippi",
+    "name": "Zippi",
+    "category": "fintech",
+    "domain": "zippi.com.br",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "lever",
+    "slug": "porter",
+    "name": "Porter",
+    "category": "devtools",
+    "domain": "porter.run",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "ashby",
+    "slug": "datafold",
+    "name": "Datafold",
+    "category": "ai",
+    "domain": "datafold.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "ashby",
+    "slug": "notabene",
+    "name": "Notabene",
+    "category": "devtools",
+    "domain": "notabene.id",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "carbonchain",
+    "name": "CarbonChain",
+    "category": "saas",
+    "domain": "carbonchain.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "ashby",
+    "slug": "quicknode",
+    "name": "Quicknode",
+    "category": "devtools",
+    "domain": "quicknode.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "ashby",
+    "slug": "svix",
+    "name": "Svix",
+    "category": "devtools",
+    "domain": "svix.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "ashby",
+    "slug": "flutterflow",
+    "name": "FlutterFlow",
+    "category": "saas",
+    "domain": "flutterflow.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "ashby",
+    "slug": "happl",
+    "name": "Happl",
+    "category": "fintech",
+    "domain": "happl.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 3
+  },
+  {
+    "ats": "ashby",
+    "slug": "clerk",
+    "name": "Clerk",
+    "category": "devtools",
+    "domain": "clerk.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "lever",
+    "slug": "reachpower",
+    "name": "Reach",
+    "category": "saas",
+    "domain": "reachpower.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "ashby",
+    "slug": "castle",
+    "name": "Castle",
+    "category": "devtools",
+    "domain": "castle.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "lever",
+    "slug": "thunkable",
+    "name": "Thunkable",
+    "category": "devtools",
+    "domain": "thunkable.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "legalist",
+    "name": "Legalist",
+    "category": "fintech",
+    "domain": "legalist.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "lever",
+    "slug": "vergesense",
+    "name": "VergeSense",
+    "category": "ai",
+    "domain": "vergesense.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "treasuryprime",
+    "name": "Treasury Prime",
+    "category": "devtools",
+    "domain": "treasuryprime.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "meruhealth",
+    "name": "Meru Health",
+    "category": "saas",
+    "domain": "meruhealth.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "ashby",
+    "slug": "benepass",
+    "name": "Benepass",
+    "category": "fintech",
+    "domain": "benepass.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "ashby",
+    "slug": "lightdash",
+    "name": "Lightdash",
+    "category": "devtools",
+    "domain": "lightdash.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "ashby",
+    "slug": "herondata",
+    "name": "Heron",
+    "category": "ai",
+    "domain": "herondata.io",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "lever",
+    "slug": "smartcuts",
+    "name": "Smartcuts",
+    "category": "saas",
+    "domain": "trysmartcuts.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "recall",
+    "name": "Recall.ai",
+    "category": "ai",
+    "domain": "recall.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "ashby",
+    "slug": "replo",
+    "name": "Replo",
+    "category": "ai",
+    "domain": "replo.app",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "ashby",
+    "slug": "accord",
+    "name": "Accord",
+    "category": "saas",
+    "domain": "inaccord.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "ashby",
+    "slug": "oneschema",
+    "name": "OneSchema",
+    "category": "ai",
+    "domain": "oneschema.co",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "lever",
+    "slug": "bolster",
+    "name": "Bolster",
+    "category": "fintech",
+    "domain": "bolsterbuilt.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "lever",
+    "slug": "newton",
+    "name": "Newton",
+    "category": "ai",
+    "domain": "joinnewton.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 2
+  },
+  {
+    "ats": "ashby",
+    "slug": "neon",
+    "name": "Neon",
+    "category": "devtools",
+    "domain": "neon.tech",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 1
+  },
+  {
+    "ats": "ashby",
+    "slug": "onechronos",
+    "name": "OneChronos",
+    "category": "ai",
+    "domain": "onechronos.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 1
+  },
+  {
+    "ats": "ashby",
+    "slug": "up",
+    "name": "UpCodes",
+    "category": "ai",
+    "domain": "up.codes",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 1
+  },
+  {
+    "ats": "ashby",
+    "slug": "weekend",
+    "name": "Weekend (fmr. Volley)",
+    "category": "ai",
+    "domain": "weekend.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 1
+  },
+  {
+    "ats": "lever",
+    "slug": "culdesac",
+    "name": "Culdesac",
+    "category": "saas",
+    "domain": "culdesac.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 1
+  },
+  {
+    "ats": "lever",
+    "slug": "sapling",
+    "name": "Sapling.ai",
+    "category": "ai",
+    "domain": "sapling.ai",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 1
+  },
+  {
+    "ats": "greenhouse",
+    "slug": "haven",
+    "name": "Haven",
+    "category": "fintech",
+    "domain": "havenservicing.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 1
+  },
+  {
+    "ats": "ashby",
+    "slug": "paragon",
+    "name": "Paragon",
+    "category": "devtools",
+    "domain": "useparagon.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 1
+  },
+  {
+    "ats": "ashby",
+    "slug": "belvo",
+    "name": "Belvo",
+    "category": "devtools",
+    "domain": "belvo.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 1
+  },
+  {
+    "ats": "ashby",
+    "slug": "liveflow",
+    "name": "LiveFlow",
+    "category": "ai",
+    "domain": "liveflow.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 1
+  },
+  {
+    "ats": "ashby",
+    "slug": "slope",
+    "name": "Slope",
+    "category": "ai",
+    "domain": "slopepay.com",
+    "verifiedAt": "2026-12-16",
+    "sampleJobCount": 1
+  }
+]
