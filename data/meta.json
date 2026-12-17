@@ -1,115 +1,116 @@
 {
-  "generatedAt": "2026-12-16T23:52:03.654Z",
-  "companiesCount": 303,
-  "activeBoardsWithJobs": 301,
-  "totalJobsCount": 5735,
-  "gzipBytes": 2759084,
+  "generatedAt": "2026-12-17T02:25:40.386Z",
+  "format": "ndjson.gz",
+  "downloadUrl": "https://github.com/tipo0407/ats-jobs-open-index/releases/download/latest-index/jobs-index.ndjson.gz",
+  "companiesCount": 2547,
+  "activeBoardsWithJobs": 2212,
+  "totalJobsCount": 43498,
+  "gzipBytes": 9373830,
   "byAts": {
-    "ashby": 2759,
-    "smartrecruiters": 248,
-    "lever": 466,
-    "greenhouse": 2262
+    "ashby": 5613,
+    "greenhouse": 34061,
+    "lever": 3824
   },
   "topTechStack": [
     {
       "tech": "Python",
-      "count": 929
+      "count": 5486
     },
     {
       "tech": "Salesforce",
-      "count": 681
-    },
-    {
-      "tech": "Anthropic",
-      "count": 516
+      "count": 3682
     },
     {
       "tech": "AWS",
-      "count": 486
+      "count": 3412
     },
     {
-      "tech": "TypeScript",
-      "count": 411
-    },
-    {
-      "tech": "GCP",
-      "count": 379
+      "tech": "Anthropic",
+      "count": 2184
     },
     {
       "tech": "Kubernetes",
-      "count": 351
+      "count": 2046
     },
     {
-      "tech": "React",
-      "count": 343
-    },
-    {
-      "tech": "OpenAI",
-      "count": 330
-    },
-    {
-      "tech": "Segment",
-      "count": 270
-    },
-    {
-      "tech": "Spark",
-      "count": 260
+      "tech": "GCP",
+      "count": 1951
     },
     {
       "tech": "Azure",
-      "count": 254
+      "count": 1880
     },
     {
-      "tech": "PostgreSQL",
-      "count": 245
-    },
-    {
-      "tech": "Snowflake",
-      "count": 200
+      "tech": "TypeScript",
+      "count": 1394
     },
     {
       "tech": "Terraform",
-      "count": 193
-    },
-    {
-      "tech": "Stripe",
-      "count": 189
-    },
-    {
-      "tech": "JavaScript",
-      "count": 185
+      "count": 1249
     },
     {
       "tech": "Java",
-      "count": 155
+      "count": 1218
     },
     {
-      "tech": "HubSpot",
-      "count": 154
+      "tech": "React",
+      "count": 1203
+    },
+    {
+      "tech": "Docker",
+      "count": 1073
+    },
+    {
+      "tech": "JavaScript",
+      "count": 1014
+    },
+    {
+      "tech": "Snowflake",
+      "count": 983
+    },
+    {
+      "tech": "PostgreSQL",
+      "count": 940
     },
     {
       "tech": "MCP",
-      "count": 146
+      "count": 924
     },
     {
-      "tech": "Node.js",
-      "count": 146
+      "tech": "C++",
+      "count": 914
     },
     {
-      "tech": "Datadog",
-      "count": 132
+      "tech": "Segment",
+      "count": 908
     },
     {
-      "tech": "Shopify",
-      "count": 132
+      "tech": "Spark",
+      "count": 905
+    },
+    {
+      "tech": "HubSpot",
+      "count": 844
+    },
+    {
+      "tech": "OpenAI",
+      "count": 731
     },
     {
       "tech": "Databricks",
-      "count": 124
+      "count": 605
+    },
+    {
+      "tech": "Kafka",
+      "count": 596
     },
     {
       "tech": "RAG",
-      "count": 121
+      "count": 573
+    },
+    {
+      "tech": "dbt",
+      "count": 567
     }
   ]
 }

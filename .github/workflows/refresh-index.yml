@@ -23,14 +23,24 @@ jobs:
       - name: Refresh ATS Jobs Index
         run: node scripts/refresh-index.mjs
 
-      - name: Commit updated index if changed
+      - name: Publish index assets to latest-index release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view latest-index >/dev/null 2>&1; then
+            gh release upload latest-index data/jobs-index.ndjson.gz data/meta.json --clobber
+          else
+            gh release create latest-index data/jobs-index.ndjson.gz data/meta.json --title "Latest Open ATS Jobs Index" --notes "Automated 6h refresh of verified Greenhouse, Ashby & Lever boards."
+          fi
+
+      - name: Commit updated metadata if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/meta.json data/jobs-index.json.gz
+          git add data/meta.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: refresh live ATS jobs index"
+            git commit -m "chore: refresh live ATS index metadata"
             git push
           fi

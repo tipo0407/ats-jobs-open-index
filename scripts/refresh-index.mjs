@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 /**
  * Self-contained Node 22 zero-dependency ATS index refresher.
- * Fetches official public JSON job boards from Greenhouse, Ashby, Lever, and SmartRecruiters,
- * tags 60+ tech-stack buying signals, scrubs emails, and emits gzipped JSON + meta summary.
+ * Fetches official public JSON job boards from Greenhouse, Ashby, and Lever
+ * with polite host-isolated pacing (Lever Crawl-delay: 1; SmartRecruiters excluded per robots.txt),
+ * tags 60+ tech-stack buying signals, scrubs emails, and emits gzipped NDJSON + meta summary.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -11,7 +12,9 @@ import { gzipSync } from 'node:zlib';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = join(__dirname, '..', 'data');
-const UA = 'TipoLab-ATS-IndexRefresher/2.0';
+const UA = 'TipoLab-ATS-IndexRefresher/2.1';
+const MAX_JOBS_PER_BOARD = 35;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const TECH_SIGNAL_RULES = [
   { name: 'PyTorch', category: 'ai_infrastructure', regex: /\bpytorch\b/i },
@@ -161,122 +164,161 @@ function extractComp(rawComp, desc = '') {
   return parseSalaryFromText(desc, equityMentioned, 'description_regex') || { salaryMin: null, salaryMax: null, salaryCurrency: null, salaryInterval: null, equityMentioned, salarySource: null };
 }
 
-async function fetchJson(url) {
-  try {
-    const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(10000) });
-    if (!res.ok) return null;
-    return await res.json();
-  } catch {
-    return null;
+async function fetchJson(url, timeoutMs = 20000) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(timeoutMs) });
+      if (res.status === 429 || res.status >= 500) {
+        if (attempt === 0) {
+          await sleep(res.status === 429 ? 2000 : 1000);
+          continue;
+        }
+        return null;
+      }
+      if (!res.ok) return null;
+      return await res.json();
+    } catch {
+      if (attempt === 0) await sleep(800);
+    }
   }
+  return null;
+}
+
+function sortAndSliceBoardJobs(jobs) {
+  return jobs
+    .sort((a, b) => String(b.publishedAt || b.updatedAt || '').localeCompare(String(a.publishedAt || a.updatedAt || '')))
+    .slice(0, MAX_JOBS_PER_BOARD);
 }
 
 async function fetchBoard(company) {
   if (company.ats === 'greenhouse') {
-    const data = await fetchJson(`https://boards-api.greenhouse.io/v1/boards/${encodeURIComponent(company.slug)}/jobs?content=true`);
-    return (data?.jobs || []).slice(0, 40).map((j) => ({
+    const withContent = !(Number(company.estJobs) > 250);
+    const data = await fetchJson(
+      `https://boards-api.greenhouse.io/v1/boards/${encodeURIComponent(company.slug)}/jobs?content=${withContent}`,
+      20000
+    );
+    const mapped = (data?.jobs || []).map((j) => ({
       sourceId: `greenhouse:${company.slug}:${j.id}`, ats: 'greenhouse', companySlug: company.slug, companyName: company.name || company.slug, companyDomain: company.domain || null, companyCategory: company.category || null,
       jobId: String(j.id), title: j.title || '', department: j.departments?.[0]?.name || null, team: j.departments?.[1]?.name || null, location: j.location?.name || 'Unspecified',
       rawWorkplaceType: null, employmentType: null, publishedAt: j.first_published || j.updated_at || null, updatedAt: j.updated_at || null,
-      applyUrl: j.absolute_url || `https://boards.greenhouse.io/${company.slug}/jobs/${j.id}`, rawCompensation: null, descriptionText: stripHtml(j.content || ''),
+      applyUrl: j.absolute_url || `https://boards.greenhouse.io/${company.slug}/jobs/${j.id}`, rawCompensation: null, descriptionText: withContent ? stripHtml(j.content || '') : '',
     }));
+    return sortAndSliceBoardJobs(mapped);
   }
   if (company.ats === 'ashby') {
-    const data = await fetchJson(`https://api.ashbyhq.com/posting-api/job-board/${encodeURIComponent(company.slug)}?includeCompensation=true`);
-    return (data?.jobs || []).slice(0, 40).map((j) => ({
+    const data = await fetchJson(`https://api.ashbyhq.com/posting-api/job-board/${encodeURIComponent(company.slug)}?includeCompensation=true`, 25000);
+    const mapped = (data?.jobs || []).map((j) => ({
       sourceId: `ashby:${company.slug}:${j.id}`, ats: 'ashby', companySlug: company.slug, companyName: company.name || company.slug, companyDomain: company.domain || null, companyCategory: company.category || null,
       jobId: String(j.id), title: j.title || '', department: j.department || null, team: j.team || null, location: j.location || (j.isRemote ? 'Remote' : 'Unspecified'),
       rawWorkplaceType: j.workplaceType || (j.isRemote ? 'Remote' : null), employmentType: j.employmentType || null, publishedAt: j.publishedAt || null, updatedAt: j.publishedAt || null,
       applyUrl: j.applyUrl || j.jobUrl || `https://jobs.ashbyhq.com/${company.slug}/${j.id}`, rawCompensation: j.compensation || null, descriptionText: j.descriptionPlain || stripHtml(j.descriptionHtml || ''),
     }));
+    return sortAndSliceBoardJobs(mapped);
   }
   if (company.ats === 'lever') {
-    const data = await fetchJson(`https://api.lever.co/v0/postings/${encodeURIComponent(company.slug)}?mode=json`);
-    return (Array.isArray(data) ? data : []).slice(0, 40).map((j) => ({
+    const data = await fetchJson(`https://api.lever.co/v0/postings/${encodeURIComponent(company.slug)}?mode=json`, 25000);
+    const mapped = (Array.isArray(data) ? data : []).map((j) => ({
       sourceId: `lever:${company.slug}:${j.id}`, ats: 'lever', companySlug: company.slug, companyName: company.name || company.slug, companyDomain: company.domain || null, companyCategory: company.category || null,
       jobId: String(j.id), title: j.text || '', department: j.categories?.department || null, team: j.categories?.team || null, location: j.categories?.location || 'Unspecified',
       rawWorkplaceType: j.workplaceType || null, employmentType: j.categories?.commitment || null, publishedAt: j.createdAt ? new Date(j.createdAt).toISOString() : null, updatedAt: j.createdAt ? new Date(j.createdAt).toISOString() : null,
       applyUrl: j.hostedUrl || j.applyUrl || `https://jobs.lever.co/${company.slug}/${j.id}`, rawCompensation: j.salaryRange || null, descriptionText: j.descriptionPlain || stripHtml(j.description || ''),
     }));
-  }
-  if (company.ats === 'smartrecruiters') {
-    const data = await fetchJson(`https://api.smartrecruiters.com/v1/companies/${encodeURIComponent(company.slug)}/postings?limit=40&offset=0`);
-    return (data?.content || []).map((j) => {
-      const loc = [j.location?.city, j.location?.region, j.location?.country].filter(Boolean).join(', ') || 'Unspecified';
-      return {
-        sourceId: `smartrecruiters:${company.slug}:${j.id}`, ats: 'smartrecruiters', companySlug: company.slug, companyName: j.company?.name || company.name || company.slug, companyDomain: company.domain || null, companyCategory: company.category || null,
-        jobId: String(j.id), title: j.name || '', department: j.department?.label || null, team: j.function?.label || null, location: j.location?.remote ? `${loc} (Remote)` : loc,
-        rawWorkplaceType: j.location?.remote ? 'Remote' : null, employmentType: j.typeOfEmployment?.label || null, publishedAt: j.releasedDate || null, updatedAt: j.releasedDate || null,
-        applyUrl: `https://jobs.smartrecruiters.com/${company.slug}/${j.id}`, rawCompensation: null, descriptionText: '',
-      };
-    });
+    return sortAndSliceBoardJobs(mapped);
   }
   return [];
 }
 
+async function runHostPool(companies, { concurrency, minGapMs }, onBoardJobs) {
+  let idx = 0;
+  let lastReqAt = 0;
+  async function worker() {
+    while (idx < companies.length) {
+      const c = companies[idx++];
+      if (concurrency === 1 && minGapMs > 0) {
+        const waitMs = minGapMs - (Date.now() - lastReqAt);
+        if (waitMs > 0) await sleep(waitMs);
+        lastReqAt = Date.now();
+      }
+      const rawJobs = await fetchBoard(c);
+      onBoardJobs(c, rawJobs);
+      if (concurrency > 1 && minGapMs > 0) await sleep(minGapMs);
+    }
+  }
+  await Promise.all(Array.from({ length: concurrency }, worker));
+}
+
 async function main() {
-  const registry = JSON.parse(readFileSync(join(DATA_DIR, 'registry.json'), 'utf8'));
+  const registry = JSON.parse(readFileSync(join(DATA_DIR, 'registry.json'), 'utf8'))
+    .filter((c) => ['greenhouse', 'ashby', 'lever'].includes(c.ats));
   const allJobs = [];
   const byAts = {};
   const techCounts = {};
   let activeBoards = 0;
-  let idx = 0;
+  const nowIso = new Date().toISOString();
 
-  async function worker() {
-    while (idx < registry.length) {
-      const c = registry[idx++];
-      const rawJobs = await fetchBoard(c);
-      if (!rawJobs.length) continue;
-      activeBoards++;
-      byAts[c.ats] = (byAts[c.ats] || 0) + rawJobs.length;
-      for (const r of rawJobs) {
-        const comp = extractComp(r.rawCompensation, r.descriptionText);
-        const hay = `${r.title}\n${r.descriptionText}`;
-        const techStack = [];
-        const cats = new Set();
-        for (const rule of TECH_SIGNAL_RULES) {
-          if (rule.regex.test(hay)) {
-            techStack.push(rule.name);
-            cats.add(rule.category);
-          }
+  function ingestBoard(c, rawJobs) {
+    if (!rawJobs.length) return;
+    activeBoards++;
+    byAts[c.ats] = (byAts[c.ats] || 0) + rawJobs.length;
+    for (const r of rawJobs) {
+      const comp = extractComp(r.rawCompensation, r.descriptionText);
+      const hay = `${r.title}\n${r.descriptionText}`;
+      const techStack = [];
+      const cats = new Set();
+      for (const rule of TECH_SIGNAL_RULES) {
+        if (rule.regex.test(hay)) {
+          techStack.push(rule.name);
+          cats.add(rule.category);
         }
-        for (const t of techStack) techCounts[t] = (techCounts[t] || 0) + 1;
-        allJobs.push({
-          sourceId: r.sourceId,
-          ats: r.ats,
-          companySlug: r.companySlug,
-          companyName: r.companyName,
-          companyDomain: r.companyDomain,
-          companyCategory: r.companyCategory,
-          jobId: r.jobId,
-          title: r.title,
-          department: r.department,
-          team: r.team,
-          seniority: classifySeniority(r.title),
-          workplaceType: classifyWorkplace(r.rawWorkplaceType, r.location, r.title, r.descriptionText),
-          location: r.location,
-          employmentType: r.employmentType,
-          ...comp,
-          techStack,
-          buyingIntentCategories: Array.from(cats),
-          publishedAt: r.publishedAt,
-          updatedAt: r.updatedAt,
-          applyUrl: r.applyUrl,
-          descriptionExcerpt: scrubEmails(r.descriptionText).slice(0, 1200),
-          scrapedAt: new Date().toISOString(),
-        });
       }
+      for (const t of techStack) techCounts[t] = (techCounts[t] || 0) + 1;
+      allJobs.push({
+        sourceId: r.sourceId,
+        ats: r.ats,
+        companySlug: r.companySlug,
+        companyName: r.companyName,
+        companyDomain: r.companyDomain,
+        companyCategory: r.companyCategory,
+        jobId: r.jobId,
+        title: r.title,
+        department: r.department,
+        team: r.team,
+        seniority: classifySeniority(r.title),
+        workplaceType: classifyWorkplace(r.rawWorkplaceType, r.location, r.title, r.descriptionText),
+        location: r.location,
+        employmentType: r.employmentType,
+        ...comp,
+        techStack,
+        buyingIntentCategories: Array.from(cats),
+        publishedAt: r.publishedAt,
+        updatedAt: r.updatedAt,
+        applyUrl: r.applyUrl,
+        descriptionExcerpt: scrubEmails(r.descriptionText).slice(0, 360),
+        scrapedAt: nowIso,
+      });
     }
   }
 
-  await Promise.all(Array.from({ length: 15 }, worker));
-  allJobs.sort((a, b) => String(b.publishedAt || '').localeCompare(String(a.publishedAt || '')));
+  const gh = registry.filter((c) => c.ats === 'greenhouse');
+  const ashby = registry.filter((c) => c.ats === 'ashby');
+  const lever = registry.filter((c) => c.ats === 'lever');
 
-  const gz = gzipSync(Buffer.from(JSON.stringify(allJobs), 'utf8'), { level: 9 });
-  writeFileSync(join(DATA_DIR, 'jobs-index.json.gz'), gz);
+  await Promise.all([
+    runHostPool(gh, { concurrency: 8, minGapMs: 100 }, ingestBoard),
+    runHostPool(ashby, { concurrency: 4, minGapMs: 250 }, ingestBoard),
+    runHostPool(lever, { concurrency: 1, minGapMs: 1050 }, ingestBoard),
+  ]);
+
+  allJobs.sort((a, b) => String(b.publishedAt || b.updatedAt || '').localeCompare(String(a.publishedAt || a.updatedAt || '')));
+
+  const ndjsonStr = allJobs.map((j) => JSON.stringify(j)).join('\n') + '\n';
+  const gz = gzipSync(Buffer.from(ndjsonStr, 'utf8'), { level: 9 });
+  writeFileSync(join(DATA_DIR, 'jobs-index.ndjson.gz'), gz);
 
   const meta = {
     generatedAt: new Date().toISOString(),
+    format: 'ndjson.gz',
+    downloadUrl: 'https://github.com/tipo0407/ats-jobs-open-index/releases/download/latest-index/jobs-index.ndjson.gz',
     companiesCount: registry.length,
     activeBoardsWithJobs: activeBoards,
     totalJobsCount: allJobs.length,
