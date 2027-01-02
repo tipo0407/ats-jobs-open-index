@@ -1,116 +1,116 @@
 {
-  "generatedAt": "2027-01-02T06:11:55.876Z",
+  "generatedAt": "2027-01-02T13:45:04.767Z",
   "format": "ndjson.gz",
   "downloadUrl": "https://github.com/tipo0407/ats-jobs-open-index/releases/download/latest-index/jobs-index.ndjson.gz",
   "companiesCount": 2547,
-  "activeBoardsWithJobs": 2122,
-  "totalJobsCount": 41564,
-  "gzipBytes": 8858553,
+  "activeBoardsWithJobs": 2028,
+  "totalJobsCount": 40297,
+  "gzipBytes": 8534769,
   "byAts": {
-    "greenhouse": 32187,
+    "greenhouse": 30920,
     "ashby": 5585,
     "lever": 3792
   },
   "topTechStack": [
     {
       "tech": "Python",
-      "count": 5293
+      "count": 5064
     },
     {
       "tech": "Salesforce",
-      "count": 3468
+      "count": 3217
     },
     {
       "tech": "AWS",
-      "count": 3220
+      "count": 3048
     },
     {
       "tech": "Anthropic",
-      "count": 2196
-    },
-    {
-      "tech": "Kubernetes",
-      "count": 1876
+      "count": 2012
     },
     {
       "tech": "GCP",
-      "count": 1825
+      "count": 1758
+    },
+    {
+      "tech": "Kubernetes",
+      "count": 1750
     },
     {
       "tech": "Azure",
-      "count": 1767
+      "count": 1692
     },
     {
       "tech": "TypeScript",
-      "count": 1333
-    },
-    {
-      "tech": "Terraform",
-      "count": 1175
-    },
-    {
-      "tech": "React",
-      "count": 1165
+      "count": 1243
     },
     {
       "tech": "Java",
-      "count": 1109
+      "count": 1096
+    },
+    {
+      "tech": "React",
+      "count": 1094
+    },
+    {
+      "tech": "Terraform",
+      "count": 1072
     },
     {
       "tech": "Docker",
-      "count": 1012
-    },
-    {
-      "tech": "JavaScript",
-      "count": 955
+      "count": 948
     },
     {
       "tech": "Snowflake",
       "count": 911
     },
     {
-      "tech": "PostgreSQL",
-      "count": 866
-    },
-    {
-      "tech": "C++",
-      "count": 838
-    },
-    {
-      "tech": "Segment",
-      "count": 820
-    },
-    {
-      "tech": "Spark",
-      "count": 819
+      "tech": "JavaScript",
+      "count": 901
     },
     {
       "tech": "MCP",
-      "count": 780
+      "count": 867
+    },
+    {
+      "tech": "Segment",
+      "count": 861
+    },
+    {
+      "tech": "Spark",
+      "count": 852
+    },
+    {
+      "tech": "C++",
+      "count": 830
     },
     {
       "tech": "HubSpot",
-      "count": 769
+      "count": 770
+    },
+    {
+      "tech": "PostgreSQL",
+      "count": 765
     },
     {
       "tech": "OpenAI",
-      "count": 711
-    },
-    {
-      "tech": "Kafka",
-      "count": 564
-    },
-    {
-      "tech": "dbt",
-      "count": 532
+      "count": 684
     },
     {
       "tech": "Databricks",
-      "count": 529
+      "count": 578
+    },
+    {
+      "tech": "Kafka",
+      "count": 548
+    },
+    {
+      "tech": "dbt",
+      "count": 538
     },
     {
       "tech": "RAG",
-      "count": 511
+      "count": 484
     }
   ]
 }
